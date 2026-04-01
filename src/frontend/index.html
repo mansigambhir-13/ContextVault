@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context Vault — Dashboard</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <h1>Context Vault</h1>
+            <span class="subtitle">Self-Improving Content Ecosystem</span>
+            <button id="btn-ingest" class="btn btn-primary" onclick="runIngest()">
+                Load Sample Data
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Stats Bar -->
+        <section id="stats-bar" class="stats-bar">
+            <div class="stat-card">
+                <div class="stat-value" id="stat-posts">-</div>
+                <div class="stat-label">Posts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-comments">-</div>
+                <div class="stat-label">Comments</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-positive">-</div>
+                <div class="stat-label">Positive</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-negative">-</div>
+                <div class="stat-label">Negative</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-learnings">-</div>
+                <div class="stat-label">Learnings</div>
+            </div>
+        </section>
+
+        <!-- Sentiment Overview -->
+        <section id="sentiment-section" class="panel" style="display:none;">
+            <h2>Sentiment Overview</h2>
+            <div class="sentiment-bar-container">
+                <div class="sentiment-bar">
+                    <div class="bar-positive" id="bar-positive"></div>
+                    <div class="bar-neutral" id="bar-neutral"></div>
+                    <div class="bar-negative" id="bar-negative"></div>
+                </div>
+                <div class="sentiment-legend">
+                    <span class="legend-item"><span class="dot dot-positive"></span> Positive</span>
+                    <span class="legend-item"><span class="dot dot-neutral"></span> Neutral</span>
+                    <span class="legend-item"><span class="dot dot-negative"></span> Negative</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Posts Grid -->
+        <section id="posts-section" class="panel" style="display:none;">
+            <h2>Posts in Vault</h2>
+            <div id="posts-grid" class="posts-grid"></div>
+        </section>
+
+        <!-- Post Detail Modal -->
+        <div id="post-modal" class="modal" style="display:none;">
+            <div class="modal-content">
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+
+        <!-- Analysis Panel -->
+        <section id="analysis-section" class="panel" style="display:none;">
+            <h2>Comment Analysis</h2>
+            <div id="analysis-body"></div>
+        </section>
+
+        <!-- Content Generator -->
+        <section id="generate-section" class="panel">
+            <h2>Content Generator</h2>
+            <p class="panel-hint">Generate new posts or improve existing ones using the Context Vault.</p>
+            <div class="generate-controls">
+                <div class="form-group">
+                    <label for="gen-pillar">Content Pillar</label>
+                    <select id="gen-pillar">
+                        <option value="">Any</option>
+                        <option value="AI product updates">AI Product Updates</option>
+                        <option value="Behind-the-scenes engineering">Behind-the-Scenes Engineering</option>
+                        <option value="Industry insights">Industry Insights</option>
+                        <option value="Community engagement">Community Engagement</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="gen-topic">Topic Hint (optional)</label>
+                    <input type="text" id="gen-topic" placeholder="e.g. multimodal AI features">
+                </div>
+                <div class="form-group">
+                    <label for="gen-count">Number of Posts</label>
+                    <select id="gen-count">
+                        <option value="1">1</option>
+                        <option value="3" selected>3</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+                <button class="btn btn-accent" onclick="generatePosts()">Generate Posts</button>
+            </div>
+            <div id="generated-posts" class="generated-posts"></div>
+        </section>
+
+        <!-- Learnings -->
+        <section id="learnings-section" class="panel" style="display:none;">
+            <h2>Strategy Learnings</h2>
+            <div id="learnings-body"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Context Vault v1.0 &mdash; NeuralEDGE (Synlex Technologies PVT. LTD.)</p>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loading" class="loading-overlay" style="display:none;">
+        <div class="spinner"></div>
+        <div id="loading-text" class="loading-text">Loading...</div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast" style="display:none;"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

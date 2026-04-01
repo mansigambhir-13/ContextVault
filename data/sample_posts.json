@@ -1,0 +1,76 @@
+[
+  {
+    "post_id": "sample_001",
+    "caption": "Introducing NeuralEDGE v2.0 — our most powerful AI engine yet. 3x faster inference, 40% lower latency, and native support for multimodal inputs. Built for teams who ship fast. #NeuralEDGE #AI #MLOps #TechInnovation",
+    "media_type": "IMAGE",
+    "like_count": 284,
+    "comments_count": 18,
+    "posted_at": "2026-03-25T10:00:00Z",
+    "engagement_rate": 0.062,
+    "permalink": "https://instagram.com/p/sample001",
+    "comments": [
+      {"comment_id": "c001", "text": "This is exactly what we needed! The latency improvement is game-changing for our real-time pipeline.", "username": "ml_engineer_dev", "created_at": "2026-03-25T11:30:00Z", "like_count": 12},
+      {"comment_id": "c002", "text": "When will multimodal support be available for on-prem deployments?", "username": "enterprise_ai", "created_at": "2026-03-25T12:00:00Z", "like_count": 8},
+      {"comment_id": "c003", "text": "Been waiting for this update! v1.x was already great, this looks incredible.", "username": "startup_cto", "created_at": "2026-03-25T12:45:00Z", "like_count": 5},
+      {"comment_id": "c004", "text": "Does this support custom fine-tuned models or only the base models?", "username": "data_scientist_22", "created_at": "2026-03-25T13:10:00Z", "like_count": 7},
+      {"comment_id": "c005", "text": "The documentation could be better. Spent hours trying to migrate from v1.", "username": "frustrated_dev", "created_at": "2026-03-25T14:00:00Z", "like_count": 15},
+      {"comment_id": "c006", "text": "Love the direction you're taking. AI infrastructure needs more players like NeuralEDGE.", "username": "vc_partner", "created_at": "2026-03-25T15:30:00Z", "like_count": 3},
+      {"comment_id": "c007", "text": "Pricing still too high for small teams. Any startup plans coming?", "username": "indie_hacker", "created_at": "2026-03-25T16:00:00Z", "like_count": 22}
+    ],
+    "insights": {
+      "impressions": 8420,
+      "reach": 5230,
+      "saved": 89,
+      "shares": 34
+    }
+  },
+  {
+    "post_id": "sample_002",
+    "caption": "Behind the scenes: how our engineering team builds and ships AI features in 2-week sprints. Thread on our process, tools, and culture. #NeuralEDGE #Engineering #AI #BuildInPublic",
+    "media_type": "CAROUSEL_ALBUM",
+    "like_count": 412,
+    "comments_count": 31,
+    "posted_at": "2026-03-22T14:00:00Z",
+    "engagement_rate": 0.091,
+    "permalink": "https://instagram.com/p/sample002",
+    "comments": [
+      {"comment_id": "c008", "text": "This is the kind of transparency more tech companies need. Respect.", "username": "tech_journalist", "created_at": "2026-03-22T15:00:00Z", "like_count": 18},
+      {"comment_id": "c009", "text": "We use a similar sprint structure. What tools do you use for sprint planning?", "username": "pm_lead", "created_at": "2026-03-22T15:30:00Z", "like_count": 6},
+      {"comment_id": "c010", "text": "Hiring? I'd love to work in a team with this culture.", "username": "senior_ml_eng", "created_at": "2026-03-22T16:00:00Z", "like_count": 9},
+      {"comment_id": "c011", "text": "2-week sprints for AI features feels aggressive. How do you handle research spikes?", "username": "ai_researcher", "created_at": "2026-03-22T16:45:00Z", "like_count": 14},
+      {"comment_id": "c012", "text": "Great carousel format. The visuals really help explain the process.", "username": "content_creator", "created_at": "2026-03-22T17:30:00Z", "like_count": 4},
+      {"comment_id": "c013", "text": "More of this please! Behind-the-scenes content >> product announcements", "username": "community_mgr", "created_at": "2026-03-22T18:00:00Z", "like_count": 21},
+      {"comment_id": "c014", "text": "What's your tech stack? Would love a deep dive on the infrastructure.", "username": "devops_enthusiast", "created_at": "2026-03-22T19:00:00Z", "like_count": 11},
+      {"comment_id": "c015", "text": "This makes me want to switch from our current provider. You clearly care about the craft.", "username": "potential_customer", "created_at": "2026-03-22T20:00:00Z", "like_count": 7}
+    ],
+    "insights": {
+      "impressions": 12800,
+      "reach": 8100,
+      "saved": 156,
+      "shares": 67
+    }
+  },
+  {
+    "post_id": "sample_003",
+    "caption": "AI model performance benchmark results are in. See how NeuralEDGE stacks up. Link in bio. #AI #Benchmarks #NeuralEDGE",
+    "media_type": "IMAGE",
+    "like_count": 67,
+    "comments_count": 5,
+    "posted_at": "2026-03-20T09:00:00Z",
+    "engagement_rate": 0.015,
+    "permalink": "https://instagram.com/p/sample003",
+    "comments": [
+      {"comment_id": "c016", "text": "Where's the actual data? This just looks like marketing.", "username": "skeptical_dev", "created_at": "2026-03-20T10:00:00Z", "like_count": 19},
+      {"comment_id": "c017", "text": "Would be more useful with comparison against specific competitors.", "username": "ml_benchmarker", "created_at": "2026-03-20T11:00:00Z", "like_count": 12},
+      {"comment_id": "c018", "text": "Link in bio doesn't work.", "username": "annoyed_user", "created_at": "2026-03-20T12:30:00Z", "like_count": 8},
+      {"comment_id": "c019", "text": "These benchmarks look cherry-picked. What about memory usage and cost?", "username": "honest_reviewer", "created_at": "2026-03-20T14:00:00Z", "like_count": 25},
+      {"comment_id": "c020", "text": "Not impressed. Show real-world use cases, not synthetic benchmarks.", "username": "pragmatic_eng", "created_at": "2026-03-20T15:00:00Z", "like_count": 16}
+    ],
+    "insights": {
+      "impressions": 3200,
+      "reach": 2100,
+      "saved": 12,
+      "shares": 5
+    }
+  }
+]

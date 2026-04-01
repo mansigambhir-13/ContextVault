@@ -1,0 +1,18 @@
+{
+  "client_id": "neuraledge",
+  "brand_name": "NeuralEDGE",
+  "tone": ["professional", "innovative", "approachable"],
+  "avoid": ["jargon-heavy", "salesy", "clickbait"],
+  "hashtag_strategy": {
+    "always": ["#NeuralEDGE", "#AI"],
+    "rotate": ["#TechInnovation", "#FutureOfAI", "#MLOps"],
+    "max_per_post": 15
+  },
+  "content_pillars": [
+    "AI product updates",
+    "Behind-the-scenes engineering",
+    "Industry insights",
+    "Community engagement"
+  ],
+  "example_captions": []
+}
